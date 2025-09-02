@@ -1,0 +1,117 @@
+PS C:\Users\nanda\Documents\INATEL\2025_2\C216\Rel_2>  c:; cd 'c:\Users\nanda\Documents\INATEL\2025_2\C216\Rel_2'; & 'c:\Users\nanda\AppData\Local\Microsoft\WindowsApps\python3.11.exe' 'c:\Users\nanda\.vscode\extensions\ms-python.debugpy-2025.10.0-win32-x64\bundled\libs\debugpy\launcher' '63431' '--' 'C:\Users\nanda\Documents\INATEL\2025_2\C216\Rel_2\crud.py' 
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 1
+Digite seu nome: Fernanda
+Digite seu email: fernanda.souza
+Digite seu curso: GES
+Aluno cadastrado com sucesso! Matrícula: GES1
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: Leonardo
+Opção inválida, tente novamente.
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 1
+Digite seu nome: Leonardo         
+Digite seu email: leonardo.ferreira
+Digite seu curso: GES
+Aluno cadastrado com sucesso! Matrícula: GES2
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 1
+Digite seu nome: Maria
+Digite seu email: marina.silva
+Digite seu curso: GES
+Aluno cadastrado com sucesso! Matrícula: GES3
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 1
+Digite seu nome: Antonio
+Digite seu email: antonio.rocha
+Digite seu curso: GEA
+Aluno cadastrado com sucesso! Matrícula: GEA1
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 2
+Nome: Fernanda | Email: fernanda.souza | Curso: GES | Matrícula: GES1
+Nome: Leonardo | Email: leonardo.ferreira | Curso: GES | Matrícula: GES2
+Nome: Maria | Email: marina.silva | Curso: GES | Matrícula: GES3
+Nome: Antonio | Email: antonio.rocha | Curso: GEA | Matrícula: GEA1
+
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 3
+Digite a matrícula do aluno que deseja atualizar: GES3
+Aluno encontrado: Maria - GES
+Novo nome: Marina
+Novo e-mail: marina.silva
+Novo curso: GEA 
+Aluno atualizado com sucesso!
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 2
+Nome: Fernanda | Email: fernanda.souza | Curso: GES | Matrícula: GES1
+Nome: Leonardo | Email: leonardo.ferreira | Curso: GES | Matrícula: GES2
+Nome: Marina | Email: marina.silva | Curso: GEA | Matrícula: GEA2
+Nome: Antonio | Email: antonio.rocha | Curso: GEA | Matrícula: GEA1
+
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 4
+Digite a matrícula do aluno que deseja remover: GEA1
+Aluno removido com sucesso
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção: 2
+Nome: Fernanda | Email: fernanda.souza | Curso: GES | Matrícula: GES1
+Nome: Leonardo | Email: leonardo.ferreira | Curso: GES | Matrícula: GES2
+Nome: Marina | Email: marina.silva | Curso: GEA | Matrícula: GEA2
+
+===== Sistema de Alunos =====
+1. Cadastrar aluno
+2. Listar alunos
+3. Atualizar aluno
+4. Deletar aluno
+5. Sair
+Escolha uma opção:
